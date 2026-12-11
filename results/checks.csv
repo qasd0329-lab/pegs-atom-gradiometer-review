@@ -1,0 +1,78 @@
+quantity,calculated,printed_in_paper,agrees
+A1 Gamma_req at 0.1 Hz,3.9478417604357434e-07,3.95e-07,True
+A1 Gamma_req at 0.05 Hz,9.869604401089358e-08,9.87e-08,True
+"T3 Moody et al. (2002), superconducting: Gamma",0.04,0.04,True
+"T3 Moody et al. (2002), superconducting: strain",1.013211836423378e-10,1e-10,True
+"T3 Moody et al. (2002), superconducting: gap 0.1 Hz",5.005700254611733,5.0,True
+"T3 Moody et al. (2002), superconducting: gap 0.05 Hz",5.818613611254588,5.8,True
+"T3 McGuirk et al. (2002), 1.4 m baseline: Gamma",28.571428571428573,29,True
+"T3 McGuirk et al. (2002), 1.4 m baseline: strain",7.237227403024128e-08,7.2e-08,True
+"T3 McGuirk et al. (2002), 1.4 m baseline: gap 0.1 Hz",7.8595722189334944,7.9,True
+"T3 McGuirk et al. (2002), 1.4 m baseline: gap 0.05 Hz",8.461632210261456,8.5,True
+"T3 Janvier et al. (2022), noise floor: Gamma",58.787753826796276,59,True
+"T3 Janvier et al. (2022), noise floor: strain",1.4891112003513428e-07,1.5e-07,True
+"T3 Janvier et al. (2022), noise floor: gap 0.1 Hz",8.172927130187198,8.2,True
+"T3 Janvier et al. (2022), noise floor: gap 0.05 Hz",8.77498712151516,8.8,True
+"T3 Janvier et al. (2022), 100 s: Gamma",70.71067811865476,71,True
+"T3 Janvier et al. (2022), 100 s: strain",1.7911224007836137e-07,1.8e-07,True
+"T3 Janvier et al. (2022), 100 s: gap 0.1 Hz",8.253125265451779,8.3,True
+"T3 Janvier et al. (2022), 100 s: gap 0.05 Hz",8.855185256779741,8.9,True
+"T3 Stray et al. (2022), quantum projection noise: Gamma",44.0,44,True
+"T3 Stray et al. (2022), quantum projection noise: strain",1.1145330200657157e-07,1.1e-07,True
+"T3 Stray et al. (2022), quantum projection noise: gap 0.1 Hz",8.047092939769957,8.0,True
+"T3 Stray et al. (2022), quantum projection noise: gap 0.05 Hz",8.64915293109792,8.6,True
+"T3 Stray et al. (2022), field: Gamma",659.0235200658624,659,True
+"T3 Stray et al. (2022), field: strain",1.6693260775303283e-06,1.7e-06,True
+"T3 Stray et al. (2022), field: gap 0.1 Hz",9.22254117780576,9.2,True
+"T3 Stray et al. (2022), field: gap 0.05 Hz",9.824601169133723,9.8,True
+Step 5 cross-check: log10(h / 1e-15) for the field value,9.22254117780576,9.2,True
+"A3 Moody et al. (2002), superconducting: low end 0.1 Hz",4.866038261182726,4.9,True
+"A3 Moody et al. (2002), superconducting: high end 0.1 Hz",5.084881500659357,5.1,True
+"A3 Moody et al. (2002), superconducting: low end 0.05 Hz",5.668458086293306,5.7,True
+"A3 Moody et al. (2002), superconducting: high end 0.05 Hz",5.892190979784214,5.9,True
+"A3 McGuirk et al. (2002), 1.4 m baseline: low end 0.1 Hz",7.8595722189334944,7.9,True
+"A3 McGuirk et al. (2002), 1.4 m baseline: high end 0.1 Hz",8.010087216765484,8.0,True
+"A3 McGuirk et al. (2002), 1.4 m baseline: low end 0.05 Hz",8.461632210261456,8.5,True
+"A3 McGuirk et al. (2002), 1.4 m baseline: high end 0.05 Hz",8.612147208093447,8.6,True
+"A3 Janvier et al. (2022), noise floor: low end 0.1 Hz",8.172927130187198,8.2,True
+"A3 Janvier et al. (2022), noise floor: high end 0.1 Hz",8.253125265451779,8.3,True
+"A3 Janvier et al. (2022), noise floor: low end 0.05 Hz",8.77498712151516,8.8,True
+"A3 Janvier et al. (2022), noise floor: high end 0.05 Hz",8.855185256779741,8.9,True
+"A3 Janvier et al. (2022), 100 s: low end 0.1 Hz",8.172927130187198,8.2,True
+"A3 Janvier et al. (2022), 100 s: high end 0.1 Hz",8.253125265451779,8.3,True
+"A3 Janvier et al. (2022), 100 s: low end 0.05 Hz",8.77498712151516,8.8,True
+"A3 Janvier et al. (2022), 100 s: high end 0.05 Hz",8.855185256779741,8.9,True
+"A3 Stray et al. (2022), quantum projection noise: low end 0.1 Hz",8.047092939769957,8.0,True
+"A3 Stray et al. (2022), quantum projection noise: high end 0.1 Hz",8.197607937601948,8.2,True
+"A3 Stray et al. (2022), quantum projection noise: low end 0.05 Hz",8.64915293109792,8.6,True
+"A3 Stray et al. (2022), quantum projection noise: high end 0.05 Hz",8.79966792892991,8.8,True
+"A3 Stray et al. (2022), field: low end 0.1 Hz",8.047092939769957,8.0,True
+"A3 Stray et al. (2022), field: high end 0.1 Hz",9.22254117780576,9.2,True
+"A3 Stray et al. (2022), field: low end 0.05 Hz",8.64915293109792,8.6,True
+"A3 Stray et al. (2022), field: high end 0.05 Hz",9.824601169133723,9.8,True
+Overall low end at 0.1 Hz,7.8595722189334944,7.9,True
+Overall high end at 0.1 Hz,9.22254117780576,9.2,True
+Overall low end at 0.05 Hz,8.461632210261456,8.5,True
+Overall high end at 0.05 Hz,9.824601169133723,9.8,True
+Gap reduction at 0.1 Hz,0.3010299956639812,0.3,True
+Gap reduction at 0.05 Hz,0.6989700043360189,0.7,True
+4.4 Stray differential acceleration,6.590235200658625e-07,6.6e-07,True
+4.4 Janvier differential acceleration,4.4194173824159224e-08,4.4e-08,True
+4.4 McGuirk differential acceleration,4e-08,4e-08,True
+"T4 MIGA, n = 1, 0.1 Hz",4.551449997972875,4.6,True
+"T4 MIGA, n = 10, 0.1 Hz",3.5514499979728753,3.6,True
+"T4 ELGAR, 0.1 Hz",-3.5100415205751654,-3.5,True
+"T4 ELGAR, 0.05 Hz",-2.6090648928966207,-2.6,True
+T5 Sorrentino differential acceleration,4.162030514064019e-08,4.2e-08,True
+T5 Sorrentino gradient noise (about 140),138.73435046880064,140,True
+T5 Sorrentino gap,8.545824268495709,8.5,True
+T5 torsion-bar prototype (about 6),6.301029995663981,6,True
+B1 prediction at 38 s,75.59518224693535,75.6,True
+B1 prediction at 100 s,46.6,46.6,True
+B1 prediction at 300 s,26.904522544236556,26.9,True
+B1 prediction at 600 s,19.024370335616016,19.0,True
+B1 prediction at 1000 s,14.736213896384648,14.7,True
+B1 prediction at 1400 s,12.454373873118975,12.5,True
+5.1 signal gradient (about 4e-4 E),0.00041999999999999996,0.0004,True
+5.1 lowest atom-gradiometer noise,28.571428571428573,29,True
+5.1 highest atom-gradiometer noise,659.0235200658624,659,True

@@ -1,0 +1,31 @@
+key,value,unit,kind,source,where_in_source,note
+h_ref,1e-15,Hz^-1/2,published,"Harms et al. (2015); Juhel et al. (2018)",text,Reference gravity-strain noise level at 0.1 Hz used in the review
+shimoda_floor,1e-15,Hz^-1/2,published,Shimoda et al. (2020),Eq. 7,Floor of the detector-noise model sqrt(S_n) = floor x (1 + (f_c/f)^2); one-sided (Eq. 8)
+shimoda_corner,0.1,Hz,published,Shimoda et al. (2020),Eq. 7,Corner frequency f_c of the same model
+moody_01,0.04,E/sqrt(Hz),digitized,Moody et al. (2002),Fig. 10,Superconducting gradiometer noise at 0.1 Hz (rounded value used in the paper)
+moody_005,0.065,E/sqrt(Hz),digitized,Moody et al. (2002),Fig. 10,Superconducting gradiometer noise at 0.05 Hz
+moody_01_low,0.029,E/sqrt(Hz),digitized,Moody et al. (2002),Fig. 10,Lower edge of the scatter of the noise trace around 0.1 Hz
+moody_01_high,0.048,E/sqrt(Hz),digitized,Moody et al. (2002),Fig. 10,Upper edge of the scatter of the noise trace around 0.1 Hz
+moody_005_low,0.046,E/sqrt(Hz),digitized,Moody et al. (2002),Fig. 10,Lower edge of the scatter around 0.05 Hz
+moody_005_high,0.077,E/sqrt(Hz),digitized,Moody et al. (2002),Fig. 10,Upper edge of the scatter around 0.05 Hz
+mcguirk_sens,4,E/sqrt(Hz),published,McGuirk et al. (2002),text,Sensitivity quoted by the source for a 10 m separation
+mcguirk_quoted_baseline,10,m,published,McGuirk et al. (2002),text,Separation for which the source quotes its sensitivity
+mcguirk_baseline,1.4,m,published,McGuirk et al. (2002),text,Actual separation of the atom clouds
+janvier_floor,40,E,published,Janvier et al. (2022),text and Fig. 2,Fitted noise floor; read in the review as the noise of one cycle (an assumption)
+janvier_cycle,1.08,s,published,Janvier et al. (2022),text,Cycle time; one gradient value per cycle
+janvier_dev_100s,5,E,published,Janvier et al. (2022),text and Fig. 3,Total deviation of the gradient after 100 s
+janvier_baseline,0.625,m,published,Janvier et al. (2022),text,Separation of the two atom clouds
+stray_field,466,E/sqrt(Hz),published,Stray et al. (2022),text and Fig. 2,Field short-term sensitivity; equals Allan deviation x sqrt(tau) (see data/allan_stray2022.csv)
+stray_qpn,44,E/sqrt(Hz),published,Stray et al. (2022),text,Quantum projection noise; a floor the instrument did not reach
+stray_baseline,1.0,m,published,Stray et al. (2022),text,Vertical baseline
+sorrentino_acc_1s,3e-9,g,published,Sorrentino et al. (2014),abstract and Sec. V,Differential acceleration at 1 s of averaging
+sorrentino_baseline,0.3,m,inferred,Sorrentino et al. (2014),text,Inferred from cloud apogees at about 60 cm and 90 cm; the source states no separation
+ishidoshiro_strain,2e-9,Hz^-1/2,published,Ishidoshiro et al. (2011),text,Torsion-bar prototype strain-equivalent noise around 0.2 Hz
+miga_n1_01,3.56e-11,Hz^-1/2,digitized,Canuel et al. (2018),Fig. 4,MIGA projected strain sensitivity at 0.1 Hz (Bragg order n = 1)
+miga_n10_01,3.56e-12,Hz^-1/2,digitized,Canuel et al. (2018),Fig. 4,MIGA projected strain sensitivity at 0.1 Hz (n = 10)
+miga_n1_005,1.42e-10,Hz^-1/2,calculated,Canuel et al. (2018),Eq. 19,MIGA n = 1 at 0.05 Hz; off the plotted range so calculated from the source equation
+miga_n10_005,1.42e-11,Hz^-1/2,digitized,Canuel et al. (2018),Fig. 4,MIGA n = 10 at 0.05 Hz
+elgar_01,3.09e-19,Hz^-1/2,digitized,Canuel et al. (2020),Fig. 5,ELGAR projected strain sensitivity at 0.1 Hz (atom shot noise only)
+elgar_005,2.46e-18,Hz^-1/2,digitized,Canuel et al. (2020),Fig. 5,ELGAR at 0.05 Hz
+harms_strain,1e-12,dimensionless,published,Harms et al. (2015),Eq. 33,Order-of-magnitude gravity strain at t = 10 s and r = 50 km for a model rupture; grows as t^7
+harms_time,10,s,published,Harms et al. (2015),Eq. 33,Time after rupture onset for the estimate above
